@@ -1,3 +1,6 @@
+#Fei Yixuan
+#30/3/2026
+#This code turns a LED on for one second and then off
 import RPi.GPIO as GPIO
 import time
 GPIO.setmode(GPIO.BCM)
